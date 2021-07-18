@@ -1,11 +1,11 @@
 ### **Permissions for ProHub**
 
 ## Player Permissions
-`prohub.disable.commands`
+```prohub.disable.commands
 
-`prohub.lobby`
+prohub.lobby
 
-`prohub.*`
+prohub.*```
 
 
 ## Admin Permissions
