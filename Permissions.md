@@ -1,17 +1,20 @@
 ### **Permissions for ProHub**
 
 ## Player Permissions
-`prohub.disable.commands`
 
-`prohub.lobby`
+`prohub.disable.commands` **W.I.P**
 
-`prohub.*`
+`prohub.spawn`
+
 
 
 ## Admin Permissions
-`prohub.reload`
 
-`prohub.help`
+`prohub.command.setspawn`
+
+`prohub.command.reload`
+
+`prohub.command.help`
 
 `prohub.worldsettings.bypass`
 
