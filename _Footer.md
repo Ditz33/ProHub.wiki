@@ -1,5 +1,2 @@
 
-***
-
-
-## ProHub by Ditz Guntlisbergen (TheD1TZ)
+### ProHub by Ditz Guntlisbergen (TheD1TZ)
