@@ -60,7 +60,8 @@ Title:
 
 # | MOTD Message                             |
 
-# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
+#-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
+
 
 MOTD:
 
@@ -82,6 +83,7 @@ MOTD:
 
 # -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
 
+
 Lobby:
 
   enabled: true
@@ -93,6 +95,32 @@ Lobby:
     yaw:
     pitch:
 
+# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
+
+# | JumpPads                                 |
+
+# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
+
+
+JumpPad:
+
+  enabled: true
+
+  message: true
+  launch-message: "&eWooooosh!"
+
+  #Get als sounds of Minecraft here https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+
+  sounds: true
+  sound: "ENTITY_FIREWORK_ROCKET_LAUNCH"
+
+  #Get al Minecraft blocks here https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+
+  topblock: "STONE_PRESSURE_PLATE"
+  underblock: "REDSTONE_BLOCK"
+
+  y-velocity: 2
+  velocity-multiplier: 2
 
 # -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
 
@@ -105,19 +133,14 @@ Tablist:
 
   enabled: true
 
-  # Should we refresh the tablist (update placeholders)?
-  refresh:
-    enabled: true
-    rate: 400 # In ticks (20 ticks = 1 second)
-
   header:
-   - "&7-=&e&lProHub&7=-"
+    - "&7-=&e&lProHub&7=-"
     - "&7This is a second line"
     - "&7Change these lines in the config file!"
     - ""
 
   footer:
-   - ""
+    - ""
     - "&7This is a footer change this line in the config file!"
     - "&7This a nother line"
     - "&7You can also use placeholders &l(PlaceholderAPI needed!)"
@@ -137,7 +160,7 @@ Scoreboard:
   title: "&7-=&e&lProHub&7=-"
 
   lines:
-   - ""
+    - ""
     - "Player: %player_name%"
     - ""
     - "Economy: %%"
@@ -148,16 +171,28 @@ Scoreboard:
 
 # -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
 
-# | Boss Bar          THIS FEATURE IS W.I.P  |
+# | Boss Bar    For now only up to 3 lines!  |
 
 # -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
 
 
 BossBar:
 
-  enabled: false
-  title:
-   - ""
+  enabled: true
+
+  title-1: "&7-= &e&lProHub&7 =-"
+  title-2: "&7-= &6&lProHub&7 =-"
+  title-3: "&7-= &e&lProHub&7 =-"
+
+  #Difrent barcolors
+  #WHITE, YELLOW, BLUE, GREEN, PINK, PURPLE, RED
+
+  barcolor-1: "YELLOW"
+  barcolor-2: "GREEN"
+  barcolor-3: "YELLOW"
+
+  #delay is in seconds
+  delay: 15
 
 # -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-#
 
@@ -212,4 +247,5 @@ WorldSettings:
   disable_block_burn: true
 
   disable_block_fire_spread: true
+
  ```
