@@ -21,7 +21,7 @@
 * Disable block placement
 * Disable block interaction
 * Disable fall damage
-* Disable void death (Teleport to Spawn)
+* Disable void death **(Teleport to Spawn)**
 * Disable weather change
 * Disable item pickup
 * Disable item drop
