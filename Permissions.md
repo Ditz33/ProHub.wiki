@@ -1,6 +1,6 @@
-### **Permissions for ProHub**
+![](https://i.imgur.com/euS4e5y.png)
 
-## Player Permissions
+# Player Permissions
 
 `prohub.disable.commands` **W.I.P**
 
@@ -8,7 +8,7 @@
 
 
 
-## Admin Permissions
+# Admin Permissions
 
 `prohub.command.setspawn`
 
