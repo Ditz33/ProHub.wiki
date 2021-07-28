@@ -10,7 +10,7 @@
 
 ## Hub Addons
 * Scoreboards W.I.P
-* BossBars W.I.P
+* BossBars Up to 3 lines!
 * Tablist
 * Join Items W.I.P
 * Launch pads W.I.P
