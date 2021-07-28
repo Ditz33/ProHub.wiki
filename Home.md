@@ -1,8 +1,3 @@
-![](https://i.imgur.com/HanUX3U.png)
-
-![](https://i.imgur.com/D0SYO2N.png?1)![](https://i.imgur.com/eNBq3i7.png)![](https://i.imgur.com/O4d5H6n.png)
-
-
 ![](https://i.imgur.com/4NiJR2R.png)
 ***
 
