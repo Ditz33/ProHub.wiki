@@ -2,18 +2,18 @@
 ***
 
 ## Custom Join Events
-* Join MOTD (PlaceholderAPI support!)
-* Join title (PlaceholderAPI support!)
+* Join MOTD **(PlaceholderAPI support!)**
+* Join title **(PlaceholderAPI support!)**
 * Join sound
-* Join/Quit messages (PlaceholderAPI support!)
+* Join/Quit messages **(PlaceholderAPI support!)**
 * Custom spawn location
 
 ## Hub Addons
-* Scoreboards W.I.P
-* BossBars Up to 3 lines!
+* Scoreboards **W.I.P**
+* BossBars **Up to 3 lines!**
 * Tablist
-* Join Items W.I.P
-* Launch pads W.I.P
+* Join Items **W.I.P**
+* Launch pads **W.I.P**
 
 
 ## World Event Management
