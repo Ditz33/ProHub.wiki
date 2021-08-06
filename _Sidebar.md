@@ -10,3 +10,8 @@
 ### [Permissions](https://github.com/TheD1TZ/ProHub/wiki/Permissions)
 
 ### [Config](https://github.com/TheD1TZ/ProHub/wiki/Config)
+
+### [Ideas](https://github.com/TheD1TZ/ProHub/wiki/W.I.P)
+
+
+***
