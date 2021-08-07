@@ -4,6 +4,7 @@
 * Player Profile
 * Lobby Selector
 * Player hider
+* Scoreboard
 
 ***
 
